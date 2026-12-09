@@ -19,7 +19,7 @@ BUGLENS is an AI-powered bug analysis tool built with **Python, Streamlit, and G
 ### 🚀 Run Locally
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/BUGLENS.git
+git clone https://github.com/SumedhDhoke/BUGLENS.git
 cd BUGLENS
 pip install -r requirements.txt
 ```
